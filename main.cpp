@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -36,19 +30,18 @@ void triangular_number() {
 }
 
 extern "C" int frost_delta();
-extern "C" void swift_kite();
-extern "C" void mellow_haven();
-extern "C" void noble_grove();
-extern "C" void gentle_orbit();
+extern "C" void prime_kite();
+extern "C" void amber_kite();
+extern "C" void frost_ember();
+extern "C" void lucid_marble();
 
 int main() {
-    mod_cycle();
     alternate_sum();
     text_contains();
     triangular_number();
-    swift_kite();
-    mellow_haven();
-    noble_grove();
-    gentle_orbit();
+    prime_kite();
+    amber_kite();
+    frost_ember();
+    lucid_marble();
     return frost_delta();
 }
